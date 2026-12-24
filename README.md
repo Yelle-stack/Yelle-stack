@@ -45,9 +45,9 @@ I'm particularly interested in **clean code, UI/UX, modern web technologies and 
 ### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vite,npm,vscode,vercel,apple" />
+  <img src="https://skillicons.dev/icons?i=git,github,vite,npm,vscode,vercel,apple" alt="Git, GitHub, Vite, npm, VS Code, Vercel, Apple" />
+  <img src="https://cdn.simpleicons.org/googlesearchconsole" width="48" height="48" alt="Google Search Console" title="Google Search Console" />
 </p>
-
 
 ## 🚀 Featured Projects
 
