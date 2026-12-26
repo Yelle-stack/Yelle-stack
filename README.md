@@ -140,7 +140,7 @@ Learning Management System built with React, Vite and Tailwind CSS.
 ## 📫 Let's Connect
 
 <p align="center">
-   <a href="https://jelenazeko.fr">
+  <a href="https://jelenazeko.fr">
     <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:jelena@sitedevelopper.com">
