@@ -48,6 +48,9 @@ I'm particularly interested in **clean code, UI/UX, modern web technologies and 
   <img src="https://skillicons.dev/icons?i=git,github,vite,npm,vscode,vercel,apple" alt="Git, GitHub, Vite, npm, VS Code, Vercel, Apple" />
   <img src="./search-console.svg" width="48" height="48" alt="Google Search Console" title="Google Search Console" />
 </p>
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🤖 DeepSeek Clone
@@ -137,7 +140,10 @@ Learning Management System built with React, Vite and Tailwind CSS.
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://github.com/Yelle-stack">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+   <a href="https://jelenazeko.fr">
+    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:jelena@sitedevelopper.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
