@@ -91,6 +91,8 @@ Learning Management System built with React, Vite and Tailwind CSS.
 
 🌐 [Live Demo](https://lms-sooty-two-58.vercel.app/)
 
+---
+
 ## 📅 Contributions
 
 <p align="center">
