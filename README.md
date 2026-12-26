@@ -106,21 +106,20 @@ Learning Management System built with React, Vite and Tailwind CSS.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats-ten-beryl-32.vercel.app/api?username=Yelle-stack&show_icons=true&hide_border=true&theme=github_dark"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-readme-stats-ten-beryl-32.vercel.app/api?username=Yelle-stack&show_icons=true&hide_border=true&theme=default"
-    />
-    <img
-      src="https://github-readme-stats-ten-beryl-32.vercel.app/api?username=Yelle-stack&show_icons=true&hide_border=true&theme=default"
-      alt="GitHub Stats"
-    />
-  </picture>
-
+ <picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats-ten-beryl-32.vercel.app/api?username=Yelle-stack&show_icons=true&hide=contribs&hide_border=true&theme=github_dark"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats-ten-beryl-32.vercel.app/api?username=Yelle-stack&show_icons=true&hide=contribs&hide_border=true&theme=default"
+  />
+  <img
+    src="https://github-readme-stats-ten-beryl-32.vercel.app/api?username=Yelle-stack&show_icons=true&hide=contribs&hide_border=true&theme=default"
+    alt="GitHub Stats"
+  />
+</picture>
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
