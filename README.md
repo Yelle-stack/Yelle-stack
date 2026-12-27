@@ -65,9 +65,11 @@ Doctor appointment booking application with a React frontend and a REST API.
 
 ### 🏨 QuickStay
 
-Hotel booking platform.
+Hotel booking platform with a React frontend and a Node.js API, using Clerk webhooks for authentication.
 
-🔗 [View on GitHub](https://github.com/Yelle-stack/HotelBookingFrontEnd)
+**React • Vite • Node.js • Express • MongoDB • Clerk**
+
+🌐 [Live Demo](https://hotel-booking-jet-seven.vercel.app/) • 🔗 [Frontend](https://github.com/Yelle-stack/HotelBookingFrontEnd) • [Backend](https://github.com/Yelle-stack/HotelBookingBackEnd)
 
 ---
 
