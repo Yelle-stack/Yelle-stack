@@ -53,6 +53,24 @@ I'm particularly interested in **clean code, UI/UX, modern web technologies and 
 
 ## 🚀 Featured Projects
 
+### 🩺 Prescripto
+
+Doctor appointment booking application with a React frontend and a REST API.
+
+**React • Tailwind CSS • Node.js • Express • MongoDB**
+
+🔗 [Frontend](https://github.com/Yelle-stack/prescripto-frontend) • [Backend](https://github.com/Yelle-stack/prescripto-backend)
+
+---
+
+### 🏨 QuickStay
+
+Hotel booking platform.
+
+🔗 [View on GitHub](https://github.com/Yelle-stack/HotelBookingFrontEnd)
+
+---
+
 ### 🤖 DeepSeek Clone
 
 AI chat application inspired by modern conversational AI interfaces.
