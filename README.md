@@ -75,7 +75,7 @@ Hotel booking platform with a React frontend and a Node.js API, using Clerk webh
 
 ### 🤖 DeepSeek Clone
 
-AI chat application inspired by modern conversational AI interfaces.
+AI chat app with Clerk authentication and saved conversation history. I built the chat interface and connected it to the DeepSeek API, with options to rename and delete chats.
 
 **Next.js • React • Tailwind CSS • Clerk • DeepSeek API**
 
