@@ -57,6 +57,8 @@ I'm particularly interested in **clean code, UI/UX, modern web technologies and 
 
 Doctor appointment booking application with a React frontend and a REST API.
 
+<img src="https://raw.githubusercontent.com/Yelle-stack/prescripto-frontend/main/screenshots/homepage.png" alt="Page d'accueil de Prescripto" width="600" />
+
 **React • Tailwind CSS • Node.js • Express • MongoDB**
 
 🔗 [Frontend](https://github.com/Yelle-stack/prescripto-frontend) • [Backend](https://github.com/Yelle-stack/prescripto-backend)
@@ -67,9 +69,9 @@ Doctor appointment booking application with a React frontend and a REST API.
 
 Hotel booking platform with a React frontend and a Node.js API, using Clerk webhooks for authentication.
 
-**React • Vite • Node.js • Express • MongoDB • Clerk**
-
 <img src="https://raw.githubusercontent.com/Yelle-stack/HotelBookingFrontEnd/main/QuickStayHome.png" alt="Page d'accueil de QuickStay" width="600" />
+
+**React • Vite • Node.js • Express • MongoDB • Clerk**
 
 🌐 [Live Demo](https://hotel-booking-jet-seven.vercel.app/) • 🔗 [Frontend](https://github.com/Yelle-stack/HotelBookingFrontEnd) • [Backend](https://github.com/Yelle-stack/HotelBookingBackEnd)
 
