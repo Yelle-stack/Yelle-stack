@@ -69,6 +69,8 @@ Hotel booking platform with a React frontend and a Node.js API, using Clerk webh
 
 **React • Vite • Node.js • Express • MongoDB • Clerk**
 
+<img src="https://raw.githubusercontent.com/Yelle-stack/HotelBookingFrontEnd/main/QuickStayHome.png" alt="Page d'accueil de QuickStay" width="600" />
+
 🌐 [Live Demo](https://hotel-booking-jet-seven.vercel.app/) • 🔗 [Frontend](https://github.com/Yelle-stack/HotelBookingFrontEnd) • [Backend](https://github.com/Yelle-stack/HotelBookingBackEnd)
 
 ---
