@@ -81,6 +81,8 @@ Hotel booking platform with a React frontend and a Node.js API, using Clerk webh
 
 AI chat app with Clerk authentication and saved conversation history. I built the chat interface and connected it to the DeepSeek API, with options to rename and delete chats.
 
+<img src="https://raw.githubusercontent.com/Yelle-stack/deepseek/main/homeDeepSeek.png" alt="Aperçu de DeepSeek Clone" width="600" />
+
 **Next.js • React • Tailwind CSS • Clerk • DeepSeek API**
 
 🌐 [Live Demo](https://deepseek-blush-iota.vercel.app/)
@@ -90,6 +92,8 @@ AI chat app with Clerk authentication and saved conversation history. I built th
 ### 🏦 BankApp
 
 Modern, responsive fintech landing page built with React, Vite and Tailwind CSS.
+
+<img src="https://raw.githubusercontent.com/Yelle-stack/bankApp/master/homeBankApp.png" alt="Aperçu de BankApp" width="600" />
 
 **React • Tailwind CSS • Vite**
 
@@ -101,6 +105,8 @@ Modern, responsive fintech landing page built with React, Vite and Tailwind CSS.
 
 Full-stack restaurant booking application with a React frontend and Express backend.
 
+<img src="https://raw.githubusercontent.com/Yelle-stack/TableUp/main/TableUpHome.png" alt="Aperçu de TableUp" width="600" />
+
 **React • Node.js • Express • MongoDB**
 
 🔗 [View on GitHub](https://github.com/Yelle-stack/TableUp)
@@ -110,6 +116,8 @@ Full-stack restaurant booking application with a React frontend and Express back
 ### 🎓 Learning Management System
 
 Learning Management System built with React, Vite and Tailwind CSS.
+
+<img src="https://raw.githubusercontent.com/Yelle-stack/lms-client/master/lmsHome.png" alt="Aperçu du Learning Management System" width="600" />
 
 **React • Vite • Tailwind CSS • Clerk**
 
